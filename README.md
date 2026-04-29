@@ -1,37 +1,12 @@
-<h1 align="center">Hi, I'm Gustavo 👋</h1>
+### Hi, I'm Gustavo 👋
 
-<p align="center">
-  Senior Full-Stack Software Engineer · 7+ years building scalable, cloud-native systems.<br/>
-  <strong>.NET</strong> · <strong>React</strong> · <strong>Microservices</strong> · Distributed Systems · DevOps · Clean Architecture
-</p>
+Senior Full-Stack Software Engineer with 7+ years building scalable, cloud-native systems.
+Specializing in **.NET**, **React**, and **microservices** — with a focus on distributed
+systems, DevOps, and clean architecture.
 
-<p align="center">
-  <a href="mailto:gustavo.mn@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=flat-square" /></a>
-  <!-- Add more once you have them:
-  <a href="https://www.linkedin.com/in/<your-handle>"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat-square" /></a>
-  <a href="https://<your-site>"><img src="https://img.shields.io/badge/Website-000?logo=googlechrome&logoColor=white&style=flat-square" /></a>
-  -->
-</p>
+📫  Reach me at [gustavo.mn@outlook.com](mailto:gustavo.mn@outlook.com)
 
 ---
-
-### A bit about me
-
-```ts
-const gustavo = {
-  role: "Senior Full-Stack Engineer",
-  yearsOfExperience: 7,
-  stack: {
-    backend:  [".NET", "C#", "Node.js"],
-    frontend: ["React", "Next.js", "Angular", "TypeScript"],
-    cloud:    ["AWS", "Azure", "Docker", "Kubernetes", "Terraform"],
-    data:     ["SQL Server", "PostgreSQL", "MongoDB", "Redis", "RabbitMQ"],
-  },
-  focus:     ["Microservices", "Distributed Systems", "DevOps", "Clean Architecture"],
-  currently: "Designing resilient, cloud-native platforms",
-  openTo:    ["Remote roles", "Tech discussions", "Mentoring"],
-};
-```
 
 ### 🛠️  Tech Stack
 
